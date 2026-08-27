@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/cotacao/cotacao.iml" filepath="$PROJECT_DIR$/cotacao/cotacao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/proposta/proposta.iml" filepath="$PROJECT_DIR$/proposta/proposta.iml" />
+      <module fileurl="file://$PROJECT_DIR$/report/report.iml" filepath="$PROJECT_DIR$/report/report.iml" />
+      <module fileurl="file://$PROJECT_DIR$/gateway-bff/gateway-bff.iml" filepath="$PROJECT_DIR$/gateway-bff/gateway-bff.iml" />
+    </modules>
+  </component>
+</project>

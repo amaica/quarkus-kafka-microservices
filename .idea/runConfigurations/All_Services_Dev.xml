@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="All Services Dev" type="CompoundRunConfigurationType">
+    <toRun name="Cotacao Dev (8080)" type="MavenRunConfiguration" />
+    <toRun name="Proposta Dev (8091)" type="MavenRunConfiguration" />
+    <toRun name="Report Dev (8081)" type="MavenRunConfiguration" />
+    <toRun name="Gateway BFF Dev (8095)" type="MavenRunConfiguration" />
+    <method v="2" />
+  </configuration>
+</component>

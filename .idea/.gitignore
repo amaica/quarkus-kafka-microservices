@@ -1,0 +1,11 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+/usage.statistics.xml
+/tasks.xml
+/httpRequests/
+/dataSources/
+/dataSources.local.xml
+/jarRepositories.xml
+/compiler.xml
+/encodings.xml
